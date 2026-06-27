@@ -1,0 +1,328 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.headerEmoji {
+  font-size: 28px;
+}
+
+.overviewCard {
+  padding: $space-5 $space-6;
+  margin-bottom: $space-6;
+}
+
+.overviewHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $space-3;
+}
+
+.overviewTitle {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.resetBtn {
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: $radius-pill;
+  border: 1px solid $gray-300;
+  background: $bg-card-solid;
+  color: $text-secondary;
+  cursor: pointer;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-danger;
+    color: $color-danger;
+  }
+}
+
+.overviewBar {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+}
+
+.overviewBar :global(.progressTrack) {
+  flex: 1;
+}
+
+.overviewPct {
+  font-size: 18px;
+  font-weight: 700;
+  color: $color-primary;
+  min-width: 48px;
+  text-align: right;
+}
+
+.overviewMeta {
+  font-size: 12px;
+  color: $text-tertiary;
+  margin-top: $space-2;
+}
+
+// 时间轴
+.timelineWrap {
+  position: relative;
+  margin-bottom: $space-6;
+  overflow-x: auto;
+  @include scrollbar-thin;
+  padding: $space-3 0;
+}
+
+.timelineLine {
+  position: absolute;
+  top: 50%;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  background: $gray-200;
+  transform: translateY(-50%);
+}
+
+.phases {
+  display: flex;
+  gap: $space-3;
+  position: relative;
+  padding: 0 $space-3;
+  min-width: max-content;
+}
+
+.phaseNode {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-3;
+  border: none;
+  background: none;
+  cursor: pointer;
+  min-width: 140px;
+  transition: transform $duration-fast;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.phaseActive {
+  transform: translateY(-2px);
+}
+
+.phaseDot {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #fff;
+  transition: box-shadow $duration-fast;
+  border: 4px solid $bg-base;
+}
+
+.phaseInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.phaseTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: $text-primary;
+}
+
+.phasePeriod {
+  font-size: 11px;
+  color: $text-tertiary;
+}
+
+.phasePct {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+// 详情
+.phaseDetail {
+  padding: $space-6;
+}
+
+.detailHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: $space-3;
+  padding-left: $space-4;
+  border-left: 4px solid;
+  margin-bottom: $space-5;
+}
+
+.detailTitle {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+}
+
+.detailDesc {
+  font-size: 13px;
+  color: $text-secondary;
+  margin-top: 4px;
+}
+
+// 分类
+.catFilter {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: $space-5;
+  padding-bottom: $space-4;
+  border-bottom: 1px solid $gray-100;
+}
+
+.catChip,
+.catActive {
+  padding: 5px 12px;
+  font-size: 12.5px;
+  border-radius: $radius-pill;
+  border: 1px solid $gray-200;
+  background: $bg-card-solid;
+  cursor: pointer;
+  color: $text-secondary;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-primary;
+  }
+}
+
+.catActive {
+  background: $color-primary;
+  border-color: $color-primary;
+  color: #fff;
+}
+
+// 任务
+.todoList {
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+}
+
+.todoItem {
+  display: flex;
+  gap: $space-3;
+  padding: $space-4;
+  border-radius: $radius-md;
+  background: $bg-card-solid;
+  border: 1px solid $gray-100;
+  cursor: pointer;
+  transition: all $duration-fast;
+
+  &:hover {
+    background: $gray-50;
+    border-color: $gray-200;
+  }
+}
+
+.todoDone {
+  opacity: 0.55;
+
+  .todoTitle {
+    text-decoration: line-through;
+  }
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  accent-color: $color-success;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.todoBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.todoTitleRow {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  flex-wrap: wrap;
+}
+
+.todoTitle {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: $text-primary;
+}
+
+.todoDesc {
+  font-size: 12.5px;
+  color: $text-secondary;
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+.todoMeta {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  flex-wrap: wrap;
+  margin-top: $space-2;
+}
+
+.catTag {
+  padding: 2px 8px;
+  border-radius: $radius-sm;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.prioTag {
+  font-size: 11px;
+  font-weight: 600;
+  color: $text-tertiary;
+
+  &[data-p='高'] { color: $color-danger; }
+  &[data-p='中'] { color: $color-warning; }
+}
+
+.deadline {
+  font-size: 11px;
+  color: $text-tertiary;
+
+  &::before {
+    content: '⏰ ';
+  }
+}
+
+.detailLink {
+  margin-left: auto;
+  font-size: 11px;
+  color: $color-primary;
+  text-decoration: none;
+  font-weight: 600;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.emptyCat {
+  text-align: center;
+  padding: $space-6;
+  color: $text-tertiary;
+  font-size: 13px;
+}

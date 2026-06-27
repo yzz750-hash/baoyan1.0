@@ -1,0 +1,275 @@
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.headerEmoji {
+  font-size: 28px;
+}
+
+.tabs {
+  display: flex;
+  gap: $space-2;
+  margin-bottom: $space-5;
+  overflow-x: auto;
+  padding-bottom: $space-2;
+  @include scrollbar-thin;
+}
+
+.tab,
+.tabActive {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-2 $space-4;
+  border: 2px solid $gray-200;
+  border-radius: $radius-pill;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  background: $bg-card-solid;
+  color: $text-secondary;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-primary;
+  }
+}
+
+.tabIcon {
+  font-size: 16px;
+}
+
+.overviewCard {
+  padding: $space-6;
+  border-top: 3px solid;
+  margin-bottom: $space-5;
+}
+
+.overviewHead {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  margin-bottom: $space-4;
+}
+
+.overviewIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: $radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.overviewTitle {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.overviewText {
+  font-size: 14px;
+  color: $text-secondary;
+  line-height: 1.7;
+  margin-bottom: $space-4;
+}
+
+.applicableBox {
+  padding: $space-3 $space-4;
+  border-radius: $radius-sm;
+  border-left: 3px solid;
+}
+
+.applicableLabel {
+  font-size: 13px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.applicableText {
+  font-size: 13.5px;
+  color: $text-primary;
+  line-height: 1.6;
+}
+
+.sectionCard {
+  padding: $space-5 $space-6;
+  margin-bottom: $space-4;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: $space-4;
+}
+
+.timeline {
+  position: relative;
+}
+
+.timelineItem {
+  display: flex;
+  gap: $space-4;
+  position: relative;
+  padding-bottom: $space-5;
+
+  &:last-child {
+    padding-bottom: 0;
+  }
+}
+
+.timelineDot {
+  flex: 0 0 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-top: 4px;
+  position: relative;
+  z-index: 1;
+}
+
+.timelineLine {
+  position: absolute;
+  left: 6px;
+  top: 18px;
+  bottom: 0;
+  width: 2px;
+  background: $gray-200;
+}
+
+.timelineContent {
+  flex: 1;
+}
+
+.timelineHead {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  margin-bottom: $space-2;
+}
+
+.timelineStage {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.timelineDuration {
+  font-size: 12px;
+  color: $text-tertiary;
+  background: $gray-100;
+  padding: 2px 8px;
+  border-radius: $radius-pill;
+}
+
+.taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.taskItem {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-2;
+  font-size: 13px;
+  color: $text-secondary;
+  padding: 3px 0;
+  line-height: 1.6;
+}
+
+.taskDot {
+  color: $text-tertiary;
+}
+
+.keyTimeBox {
+  padding: $space-4;
+  border-radius: $radius-md;
+  border-left: 3px solid;
+}
+
+.keyTimeText {
+  font-size: 14px;
+  color: $text-primary;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.materialGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: $space-2;
+}
+
+.materialItem {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-2 $space-3;
+  background: $gray-50;
+  border-radius: $radius-sm;
+}
+
+.materialIcon {
+  font-size: 16px;
+}
+
+.materialText {
+  font-size: 13px;
+  color: $text-primary;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+}
+
+.faqItem {
+  padding: $space-3 $space-4;
+  background: $gray-50;
+  border-radius: $radius-sm;
+}
+
+.faqQ,
+.faqA {
+  display: flex;
+  gap: $space-2;
+  line-height: 1.6;
+}
+
+.faqQ {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: $text-primary;
+  margin-bottom: $space-2;
+}
+
+.faqA {
+  font-size: 13px;
+  color: $text-secondary;
+}
+
+.faqQMark,
+.faqAMark {
+  flex: 0 0 20px;
+  height: 20px;
+  border-radius: $radius-sm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.faqQMark {
+  background: $color-primary;
+  color: white;
+}
+
+.faqAMark {
+  background: $color-success;
+  color: white;
+}

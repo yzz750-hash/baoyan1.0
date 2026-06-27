@@ -1,0 +1,136 @@
+@use "variables" as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: $font-sans;
+  color: $text-primary;
+  background: $bg-base;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+// 渐变氛围背景
+#root {
+  background:
+    radial-gradient(at 0% 0%, rgba(10, 132, 255, 0.08) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(90, 200, 250, 0.06) 0px, transparent 50%),
+    radial-gradient(at 50% 100%, rgba(52, 199, 89, 0.05) 0px, transparent 50%),
+    $bg-base;
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+// 通用工具类
+.glass {
+  @include glass;
+}
+
+.scroll-y {
+  overflow-y: auto;
+  @include scrollbar-thin;
+}
+
+// 文字省略
+.ellipsis {
+  @include clamp(1);
+}
+
+// 滚动条全局
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: $gray-300;
+  border-radius: $radius-pill;
+  &:hover {
+    background: $gray-400;
+  }
+}
+
+// 选中文本
+::selection {
+  background: rgba(10, 132, 255, 0.2);
+}
+
+// 动画
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp $duration-base $ease-out both;
+}
+
+.fade-in {
+  animation: fadeIn $duration-base $ease-out both;
+}

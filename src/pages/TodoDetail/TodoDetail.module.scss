@@ -1,0 +1,257 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.headerEmoji {
+  font-size: 28px;
+}
+
+.backLink {
+  display: inline-block;
+  font-size: 13px;
+  color: $color-primary;
+  text-decoration: none;
+  margin-bottom: $space-4;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.overviewCard {
+  padding: $space-5 $space-6;
+  margin-bottom: $space-4;
+}
+
+.overviewHead {
+  display: flex;
+  gap: $space-3;
+  align-items: flex-start;
+  margin-bottom: $space-4;
+}
+
+.checkBtn,
+.checkBtnDone {
+  flex: 0 0 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid $gray-300;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  color: white;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-success;
+  }
+}
+
+.checkBtnDone {
+  background: $color-success;
+  border-color: $color-success;
+}
+
+.overviewInfo {
+  flex: 1;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: $text-primary;
+  display: block;
+}
+
+.titleDone {
+  @extend .title;
+  text-decoration: line-through;
+  color: $text-tertiary;
+}
+
+.desc {
+  font-size: 13px;
+  color: $text-secondary;
+  margin-top: 4px;
+  line-height: 1.6;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: $space-2;
+}
+
+.metaChip {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: $radius-pill;
+}
+
+.deadline {
+  font-size: 12px;
+  color: $text-tertiary;
+  margin-left: auto;
+}
+
+.sectionCard {
+  padding: $space-5 $space-6;
+  margin-bottom: $space-4;
+}
+
+.sectionHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $space-3;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: $text-primary;
+}
+
+.progressText {
+  font-size: 13px;
+  color: $text-secondary;
+  font-weight: 600;
+}
+
+.stepProgress {
+  height: 6px;
+  background: $gray-100;
+  border-radius: $radius-pill;
+  overflow: hidden;
+  margin-bottom: $space-4;
+}
+
+.stepProgressFill {
+  height: 100%;
+  border-radius: $radius-pill;
+  transition: width $duration-slow $ease-out;
+}
+
+.stepList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.stepItem {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  padding: $space-2 0;
+}
+
+.stepCheck,
+.stepCheckDone {
+  flex: 0 0 22px;
+  height: 22px;
+  border-radius: $radius-sm;
+  border: 2px solid $gray-300;
+  background: transparent;
+  cursor: pointer;
+  font-size: 12px;
+  color: white;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-primary;
+  }
+}
+
+.stepCheckDone {
+  background: $color-primary;
+  border-color: $color-primary;
+}
+
+.stepText {
+  font-size: 13.5px;
+  color: $text-primary;
+}
+
+.stepTextDone {
+  @extend .stepText;
+  text-decoration: line-through;
+  color: $text-tertiary;
+}
+
+.notesArea {
+  width: 100%;
+  padding: $space-3 $space-4;
+  border: 1px solid $gray-200;
+  border-radius: $radius-md;
+  font-size: 13.5px;
+  font-family: inherit;
+  background: $bg-card-solid;
+  color: $text-primary;
+  line-height: 1.6;
+  resize: vertical;
+
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+    box-shadow: 0 0 0 3px $color-primary-soft;
+  }
+}
+
+.saveHint {
+  font-size: 11px;
+  color: $color-success;
+  margin-top: $space-2;
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  gap: $space-3;
+  margin-top: $space-5;
+}
+
+.actionBtnPrimary,
+.actionBtnSecondary,
+.actionBtnGhost {
+  padding: $space-3 $space-5;
+  border-radius: $radius-md;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all $duration-fast;
+}
+
+.actionBtnPrimary {
+  background: $color-success;
+  color: white;
+
+  &:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+  }
+}
+
+.actionBtnSecondary {
+  background: $gray-100;
+  color: $text-secondary;
+}
+
+.actionBtnGhost {
+  background: transparent;
+  color: $text-secondary;
+  border: 1px solid $gray-200;
+
+  &:hover {
+    border-color: $color-primary;
+    color: $color-primary;
+  }
+}
+
+.empty {
+  padding: $space-8;
+  text-align: center;
+}

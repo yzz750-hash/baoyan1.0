@@ -1,0 +1,301 @@
+.page {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.headerEmoji {
+  font-size: 28px;
+}
+
+.selectorCard {
+  padding: $space-5 $space-6;
+  margin-bottom: $space-5;
+}
+
+.selectorHint {
+  font-size: 13px;
+  color: $text-secondary;
+  margin-bottom: $space-3;
+}
+
+.selectorGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: $space-2;
+}
+
+.selectorItem {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-3;
+  border: 2px solid $gray-200;
+  border-radius: $radius-md;
+  background: $bg-card-solid;
+  cursor: pointer;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-primary;
+  }
+}
+
+.selected {
+  border-width: 2px;
+}
+
+.selIcon {
+  font-size: 20px;
+}
+
+.selName {
+  font-size: 13px;
+  font-weight: 600;
+  flex: 1;
+  text-align: left;
+}
+
+.compareCard {
+  padding: $space-6;
+  margin-bottom: $space-6;
+  overflow-x: auto;
+  @include scrollbar-thin;
+}
+
+.compareTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: $space-4;
+}
+
+.compareTable {
+  min-width: 600px;
+}
+
+.tableHead {
+  display: flex;
+  border-bottom: 2px solid $gray-200;
+  padding-bottom: $space-3;
+  margin-bottom: $space-2;
+}
+
+.headCell {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 700;
+  min-width: 120px;
+
+  &:first-child {
+    flex: 0 0 100px;
+    color: $text-secondary;
+  }
+}
+
+.tableRow {
+  display: flex;
+  align-items: center;
+  padding: $space-3 0;
+  border-bottom: 1px solid $gray-100;
+}
+
+.rowLabel {
+  flex: 0 0 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: $text-secondary;
+}
+
+.invertTip {
+  font-size: 10px;
+  color: $text-tertiary;
+  margin-left: 4px;
+}
+
+.rowCell {
+  flex: 1;
+  min-width: 120px;
+  padding-right: $space-3;
+}
+
+.cellText {
+  font-size: 12.5px;
+  color: $text-primary;
+  line-height: 1.5;
+}
+
+.scoreBar {
+  position: relative;
+  height: 24px;
+  background: $gray-100;
+  border-radius: $radius-sm;
+  overflow: hidden;
+}
+
+.scoreFill {
+  height: 100%;
+  border-radius: $radius-sm;
+  transition: width $duration-slow $ease-out;
+}
+
+.scoreNum {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 11px;
+  font-weight: 700;
+  color: $text-primary;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin: $space-6 0 $space-3;
+}
+
+.tabs {
+  display: flex;
+  gap: $space-2;
+  margin-bottom: $space-4;
+  overflow-x: auto;
+  padding-bottom: $space-2;
+  @include scrollbar-thin;
+}
+
+.tab,
+.tabActive {
+  padding: $space-2 $space-4;
+  border: 2px solid $gray-200;
+  border-radius: $radius-pill;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  background: $bg-card-solid;
+  color: $text-secondary;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-primary;
+  }
+}
+
+.tabActive {
+  background: $color-primary-soft;
+}
+
+.detailCard {
+  padding: $space-6;
+  border-top: 3px solid;
+}
+
+.detailHead {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  margin-bottom: $space-5;
+}
+
+.detailIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: $radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.detailTitleWrap {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+}
+
+.detailTitle {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-4;
+  margin-bottom: $space-5;
+}
+
+.detailBlock {
+  margin-bottom: $space-4;
+}
+
+.blockTitle {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: $space-2;
+  color: $text-primary;
+}
+
+.proList,
+.conList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    font-size: 13px;
+    color: $text-secondary;
+    padding: $space-1 0 $space-1 $space-4;
+    position: relative;
+    line-height: 1.6;
+
+    &::before {
+      position: absolute;
+      left: 0;
+    }
+  }
+}
+
+.proList li::before {
+  content: '✓';
+  color: $color-success;
+  font-weight: 700;
+}
+
+.conList li::before {
+  content: '✗';
+  color: $color-danger;
+  font-weight: 700;
+}
+
+.subjectChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.suggestionBox {
+  padding: $space-4;
+  border-radius: $radius-md;
+  border-left: 3px solid;
+  margin-top: $space-4;
+}
+
+.suggestionLabel {
+  font-size: 13px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.suggestionText {
+  font-size: 13.5px;
+  color: $text-primary;
+  line-height: 1.6;
+}
+
+@include respond-to(mobile) {
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+}

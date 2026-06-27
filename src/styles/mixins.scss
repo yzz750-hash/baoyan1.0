@@ -1,0 +1,67 @@
+@use "variables" as *;
+
+// ========== Mixins ==========
+
+@mixin glass {
+  background: $bg-glass;
+  backdrop-filter: $blur-glass;
+  -webkit-backdrop-filter: $blur-glass;
+}
+
+@mixin card {
+  background: $bg-card-solid;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+@mixin card-glass {
+  @include glass;
+  border-radius: $radius-lg;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: $shadow-md;
+}
+
+@mixin hover-lift {
+  transition: transform $duration-base $ease-out, box-shadow $duration-base $ease-out;
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: $shadow-lg;
+  }
+}
+
+@mixin scrollbar-thin {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: $gray-300;
+    border-radius: $radius-pill;
+    &:hover {
+      background: $gray-400;
+    }
+  }
+}
+
+@mixin clamp($lines: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@mixin respond-to($bp) {
+  @if $bp == mobile {
+    @media (max-width: 768px) {
+      @content;
+    }
+  } @else if $bp == tablet {
+    @media (max-width: 1024px) {
+      @content;
+    }
+  }
+}

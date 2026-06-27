@@ -1,0 +1,201 @@
+.pageHeader {
+  margin-bottom: $space-6;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: $space-4;
+}
+
+.headerIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: $radius-md;
+  background: linear-gradient(135deg, rgba(10, 132, 255, 0.12), rgba(90, 200, 250, 0.12));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: $text-primary;
+  line-height: 1.15;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: $text-secondary;
+  margin-top: 4px;
+}
+
+.card {
+  @include card;
+  padding: $space-6;
+  transition: transform $duration-base $ease-out, box-shadow $duration-base $ease-out;
+
+  &:hover {
+    box-shadow: $shadow-md;
+  }
+}
+
+.glass {
+  @include card-glass;
+}
+
+// 徽章
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: $radius-pill;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.b_blue { background: $tag-blue-bg; color: $tag-blue-text; }
+.b_green { background: $tag-green-bg; color: $tag-green-text; }
+.b_yellow { background: $tag-yellow-bg; color: $tag-yellow-text; }
+.b_red { background: $tag-red-bg; color: $tag-red-text; }
+.b_gray { background: $tag-gray-bg; color: $tag-gray-text; }
+.b_purple { background: #ede9fe; color: #6d28d9; }
+
+.solid {
+  &.b_blue { background: #0a84ff; color: #fff; }
+  &.b_green { background: #34c759; color: #fff; }
+  &.b_red { background: #ff3b30; color: #fff; }
+}
+
+// 进度条
+.progressTrack {
+  width: 100%;
+  height: 8px;
+  background: $gray-200;
+  border-radius: $radius-pill;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: $radius-pill;
+  transition: width $duration-slow $ease-out;
+}
+
+// 统计卡
+.statCard {
+  @include card;
+  padding: $space-5;
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+}
+
+.statTop {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+}
+
+.statIcon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: $text-secondary;
+  font-weight: 500;
+}
+
+.statValue {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.statSub {
+  font-size: 12px;
+  color: $text-tertiary;
+}
+
+// 折叠面板
+.accordion {
+  border-radius: $radius-md;
+  overflow: hidden;
+  border: 1px solid $gray-200;
+  background: $bg-card-solid;
+}
+
+.accHeader {
+  width: 100%;
+  padding: $space-4 $space-5;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  transition: background $duration-fast;
+
+  &:hover {
+    background: $gray-50;
+  }
+}
+
+.accTitleWrap {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  width: 100%;
+}
+
+.chevron {
+  display: inline-block;
+  transform: rotate(-90deg);
+  font-size: 20px;
+  color: $text-tertiary;
+  transition: transform $duration-fast $ease-out;
+  line-height: 1;
+
+  &[data-open='true'] {
+    transform: rotate(90deg);
+  }
+}
+
+.accTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: $text-primary;
+}
+
+.accBody {
+  padding: 0 $space-5 $space-5;
+  animation: fadeIn $duration-fast $ease-out both;
+}
+
+// 空状态
+.empty {
+  text-align: center;
+  padding: $space-12 $space-6;
+  color: $text-tertiary;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  margin-bottom: $space-3;
+}
+
+.emptyText {
+  font-size: 14px;
+}

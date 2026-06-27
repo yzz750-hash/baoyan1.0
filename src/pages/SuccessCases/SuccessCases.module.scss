@@ -1,0 +1,188 @@
+.page {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.headerEmoji {
+  font-size: 28px;
+}
+
+.filterCard {
+  padding: $space-5 $space-6;
+  margin-bottom: $space-5;
+}
+
+.filterRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: $space-2;
+  margin-bottom: $space-3;
+}
+
+.filterLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: $text-secondary;
+  min-width: 50px;
+}
+
+.chip,
+.chipActive {
+  padding: 4px 12px;
+  border: 1px solid $gray-200;
+  border-radius: $radius-pill;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  background: $bg-card-solid;
+  color: $text-secondary;
+  transition: all $duration-fast;
+
+  &:hover {
+    border-color: $color-primary;
+    color: $color-primary;
+  }
+}
+
+.chipActive {
+  background: $color-primary;
+  color: white;
+  border-color: $color-primary;
+}
+
+.search {
+  width: 100%;
+  padding: $space-3 $space-4;
+  border: 1px solid $gray-200;
+  border-radius: $radius-md;
+  font-size: 13px;
+  background: $bg-card-solid;
+  margin-top: $space-2;
+
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+    box-shadow: 0 0 0 3px $color-primary-soft;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: $space-4;
+}
+
+.caseLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.caseCard {
+  padding: $space-5;
+  height: 100%;
+  cursor: pointer;
+  transition: transform $duration-fast, box-shadow $duration-fast;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-lg;
+  }
+}
+
+.caseHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $space-2;
+}
+
+.caseYear {
+  font-size: 12px;
+  color: $text-tertiary;
+  font-weight: 600;
+}
+
+.caseTitle {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: $space-2;
+  color: $text-primary;
+}
+
+.caseMeta {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  margin-bottom: $space-3;
+  flex-wrap: wrap;
+}
+
+.caseApplicant {
+  font-size: 13px;
+  font-weight: 600;
+  color: $text-primary;
+}
+
+.caseBg {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.caseTarget {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-2 $space-3;
+  background: $color-primary-soft;
+  border-radius: $radius-sm;
+  margin-bottom: $space-3;
+}
+
+.targetIcon {
+  font-size: 14px;
+}
+
+.targetText {
+  font-size: 13px;
+  font-weight: 600;
+  color: $color-primary;
+}
+
+.caseInfo {
+  font-size: 12px;
+  color: $text-secondary;
+  line-height: 1.7;
+  margin-bottom: $space-3;
+}
+
+.infoLabel {
+  color: $text-tertiary;
+  font-weight: 600;
+}
+
+.caseTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tag {
+  font-size: 11px;
+  color: $text-tertiary;
+  background: $gray-100;
+  padding: 2px 6px;
+  border-radius: $radius-sm;
+}
+
+.empty {
+  padding: $space-8 $space-6;
+  text-align: center;
+  color: $text-tertiary;
+}
+
+.emptyIcon {
+  font-size: 40px;
+  margin-bottom: $space-3;
+}
